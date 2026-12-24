@@ -167,5 +167,5 @@ A	0	A1		pamata vai zemāka		lv
 A	0	A2		vidējā vai vidējā profesionālā		lv								
 A	0	A3		augstākā (bakalaurs vai līdzvērtīga)		lv								
 A	0	A4		augstākā (maģistrs vai doktors)		lv								
-Q	T	Q13	1	Ja vēlaties, pastāstiet, kāpēc sakāt tieši tā.		lv		N						
+Q	T	Q13	1	Vai vēlaties ko piebilst par to, kāpēc lietojat tieši šo nosaukuma formu?	Piemēram, kur un no kā to iemācījāties. Šis jautājums nav obligāts.	lv		N						
 Q	S	kanals	1	Kanāls	Slēpts lauks, ko aizpilda no saites parametra ?kanals=	lv		N					1	
