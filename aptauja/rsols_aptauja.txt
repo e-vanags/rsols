@@ -123,9 +123,16 @@ A	0	P40		Valkas novads		lv
 A	0	P41		Valmieras novads		lv								
 A	0	P42		Ventspils novads		lv								
 A	0	P43		Ārpus Latvijas		lv								
-Q	F	Q8	1	Kurā Latvijas daļā uzauga Jūsu vecāki?		lv		Y						
-SQ	0	SQ001		Māte		lv								
-SQ	0	SQ002		Tēvs		lv								
+Q	!	Q8a	1	Kurā Latvijas daļā uzauga Jūsu māte?		lv		Y						
+A	0	A1		Kurzeme		lv								
+A	0	A2		Zemgale		lv								
+A	0	A3		Sēlija		lv								
+A	0	A4		Vidzeme		lv								
+A	0	A5		Latgale		lv								
+A	0	A6		Rīga		lv								
+A	0	A7		ārpus Latvijas		lv								
+A	0	A9		nezinu		lv								
+Q	!	Q8b	1	Kurā Latvijas daļā uzauga Jūsu tēvs?		lv		Y						
 A	0	A1		Kurzeme		lv								
 A	0	A2		Zemgale		lv								
 A	0	A3		Sēlija		lv								
