@@ -15,7 +15,7 @@ S		showxquestions		N
 S		shownoanswer		N										
 SL		surveyls_title		R*sols		lv								
 SL		surveyls_description		Aptauja par viena ēdiena nosaukumu Latvijas novados		lv								
-SL		surveyls_welcometext		<p><strong>Kā jūs saucat šo ēdienu?</strong></p><p>Šajā pētījumā tiek noskaidrots, kā dažādās Latvijas vietās sauc auksto salātu ēdienu, ko parasti gatavo no kartupeļiem, gurķiem, olām un krējuma vai majonēzes mērces. Aptauja nav par ēdiena recepti vai sastāvu, tikai par nosaukuma lietojumu. Aptauja ir anonīma, tajā ir 13 jautājumi, un aizpildīšana aizņems apmēram 3 minūtes. Pareizu vai nepareizu atbilžu nav.</p><p>Aptauja paredzēta 18 gadus veciem un vecākiem. Rezultāti tiks publicēti kā karte.</p><p>Aptaujas veicējs: [vārds, uzvārds, iestāde, e-pasts]</p>		lv								
+SL		surveyls_welcometext		<p><strong>Kā jūs saucat šo ēdienu?</strong></p><p>Šajā pētījumā tiek noskaidrots, kā dažādās Latvijas vietās sauc tradicionālo svētku galda salātu ēdienu, kas šeit apzīmēts kā „R*sols”. Aptauja nav par recepti vai sastāvdaļām, tikai par nosaukuma lietojumu. Aptauja ir anonīma, tajā ir 13 jautājumi, un aizpildīšana aizņems apmēram 3 minūtes. Pareizu vai nepareizu atbilžu nav.</p><p>Aptauja paredzēta 18 gadus veciem un vecākiem. Rezultāti tiks publicēti kā karte.</p><p>Aptaujas veicējs: [vārds, uzvārds, iestāde, e-pasts]</p>		lv								
 SL		surveyls_endtext		<p>Paldies! Abas formas ir plaši lietotas. Rezultāti tiks publicēti vietnē e-vanags.github.io/rsols.</p>		lv								
 G		Vārda lietojums	1			lv								
 Q	L	Q1	1	Kā jūs parasti sakāt, kad runājat?		lv		Y	Y			1		
