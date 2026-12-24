@@ -1,6 +1,6 @@
 # R\*sols
 
-Aptauja par viena ēdiena nosaukuma divu formu lietojumu Latvijas pašvaldībās. Projekta mērķis ir ar nelielu humoru parādīt, kā strīdu no komentāru sadaļas var izšķirt ar zinātnisku metodi: hipotēzes pirms datiem, iepriekš noteikts analīzes slieksnis, atvērti dati un kods.
+Aptauja par viena ēdiena nosaukuma divu formu lietojumu Latvijas pašvaldībās. Projekta mērķis ir parādīt, kā publiski diskutētu jautājumu var pārbaudīt ar zinātnisku metodi: hipotēzes pirms datiem, iepriekš noteikts analīzes slieksnis, atvērti dati un kods.
 
 Autors: Edmunds Vanags, biedrība Slow Science.
 
@@ -11,7 +11,7 @@ Autors: Edmunds Vanags, biedrība Slow Science.
 | `PREREG.md` | Priekšreģistrācija: astoņas hipotēzes, analīzes plāns, analīzes slieksnis, jaudas pamatojums |
 | `aptauja/rsols_aptauja.txt` | Aptaujas struktūra LimeSurvey importa formātā (13 jautājumi) |
 
-Lapa, analīzes kods un atvērtie dati tiks pievienoti vēlāk.
+Analīzes kods un atvērtie dati tiks pievienoti vēlāk. Projekta lapa: https://e-vanags.github.io/rsols/
 
 ## Priekšreģistrācija
 
