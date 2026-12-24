@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>R*sols. Aptauja par ēdiena nosaukumu Latvijas novados</title>
+<title>R*sols. Ēdiena nosaukuma formu izplatība Latvijas novados</title>
 <meta name="description" content="Rasols vai rosols? Anonīma 3 minūšu aptauja par to, kā šo ēdienu sauc dažādās Latvijas vietās. Hipotēzes reģistrētas iepriekš, dati būs atvērti.">
-<meta property="og:title" content="R*sols. Aptauja par ēdiena nosaukumu Latvijas novados">
+<meta property="og:title" content="R*sols. Ēdiena nosaukuma formu izplatība Latvijas novados">
 <meta property="og:description" content="Kā jūs saucat šo ēdienu? 13 jautājumi, apmēram 3 minūtes, anonīmi.">
 <style>
 :root{--ink:#111;--muted:#666;--line:#ddd;--fill:#bbb}
@@ -23,19 +23,19 @@ section{padding:32px 0;border-top:1px solid var(--line)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .btn{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;padding:11px 22px;border-radius:4px}
 .btn.off{background:#bbb}
-.count{display:flex;gap:22px;align-items:center;border:1px solid var(--line);border-radius:6px;padding:18px;margin-top:28px}
-.count svg{width:110px;height:88px;flex:none}
+.count{border:1px solid var(--line);border-radius:6px;padding:18px;margin-top:28px}
 .count .n{font-size:2rem;font-weight:700;line-height:1.1}
 .count .n small{font-size:1rem;font-weight:400;color:var(--muted)}
-.bar{height:8px;background:#eee;border-radius:4px;overflow:hidden;margin:10px 0 6px;min-width:200px}
-.bar i{display:block;height:100%;background:#555;width:0}
+.waffle{display:grid;grid-template-columns:repeat(30,1fr);gap:3px;margin:12px 0 8px}
+.waffle i{aspect-ratio:1;background:#e6e6e6;border-radius:1px}
+.waffle i.on{background:#444}
 ol,ul{padding-left:1.3em;margin:.5em 0}
 li{margin:.3em 0}
 .lock{border:1px solid var(--line);border-radius:6px;padding:22px;text-align:center;background:#f6f6f6;margin-top:14px}
 .lock b{display:block;font-size:1.1rem}
 .note{border-left:3px solid #999;padding:6px 14px;background:#f6f6f6;margin:12px 0}
 footer{padding:28px 0 56px;border-top:1px solid var(--line)}
-@media (max-width:560px){.count{flex-direction:column;align-items:flex-start}h1{font-size:2.1rem}}
+@media (max-width:560px){h1{font-size:2.1rem}.waffle{grid-template-columns:repeat(15,1fr)}}
 </style>
 </head>
 <body>
@@ -43,23 +43,15 @@ footer{padding:28px 0 56px;border-top:1px solid var(--line)}
 <header class="wrap">
   <h1 aria-hidden="true">R*sols</h1>
   <span class="sr">Rasols vai rosols</span>
-  <p class="sub">Aptauja par viena ēdiena nosaukuma lietojumu Latvijas novados</p>
+  <p class="sub">Pētījums par ēdiena nosaukuma formu izplatību Latvijas novados</p>
   <p>Latviešu valodā šim ēdienam tiek lietotas divas nosaukuma formas, kas atšķiras ar otro burtu. Par to, kura forma ir pareiza, publiski tiek diskutēts gadiem, taču datu par abu formu izplatību Latvijā nav. Šajā pētījumā tiks noskaidrots, kur un cik bieži katra forma tiek lietota un kā tās izvēle ir saistīta ar bērnības dzīvesvietu, ģimeni, vecumu un valodas normu.</p>
   <p style="margin-top:20px"><a class="btn" href="#aptauja">Piedalīties aptaujā</a></p>
   <p class="muted">13 jautājumi, apmēram 3 minūtes, anonīmi, no 18 gadu vecuma.</p>
 
   <div class="count" aria-live="polite">
-    <svg viewBox="0 0 150 120" aria-hidden="true">
-      <defs><clipPath id="bowlclip"><path d="M14 46 Q22 108 75 110 Q128 108 136 46 Z"/></clipPath></defs>
-      <path d="M14 46 Q22 108 75 110 Q128 108 136 46 Z" fill="#fff" stroke="#888" stroke-width="3"/>
-      <rect id="fill" x="0" y="110" width="150" height="0" fill="#bbb" clip-path="url(#bowlclip)"/>
-      <ellipse cx="75" cy="46" rx="61" ry="11" fill="none" stroke="#888" stroke-width="3"/>
-    </svg>
-    <div style="flex:1">
-      <div class="n"><span id="n">0</span> <small>no 1500 atbildēm</small></div>
-      <div class="bar"><i id="bar"></i></div>
-      <div class="muted" id="upd">Rezultāti tiks publicēti, kad būs saņemtas 1500 derīgas atbildes.</div>
-    </div>
+    <div class="n"><span id="n">0</span> <small>no 1500 atbildēm</small></div>
+    <div class="waffle" id="waffle" aria-hidden="true"></div>
+    <div class="muted">Viens kvadrāts ir 10 atbildes. <span id="upd">Rezultāti tiks publicēti, kad būs saņemtas 1500 derīgas atbildes.</span></div>
   </div>
 </header>
 
@@ -135,18 +127,18 @@ footer{padding:28px 0 56px;border-top:1px solid var(--line)}
 </footer>
 
 <script>
+const W = document.getElementById("waffle");
+for (let i = 0; i < 150; i++) W.appendChild(document.createElement("i"));
 function show(d) {
   const n = Math.max(0, +d.n || 0), goal = +d.slieksnis || 1500;
-  const share = Math.min(1, n / goal);
   document.getElementById("n").textContent = n.toLocaleString("lv-LV");
-  document.getElementById("bar").style.width = (share * 100) + "%";
-  const h = 64 * share, f = document.getElementById("fill");
-  f.setAttribute("y", 110 - h); f.setAttribute("height", h);
+  const on = Math.min(150, Math.floor(n / (goal / 150)));
+  [...W.children].forEach((c, i) => c.classList.toggle("on", i < on));
   const left = Math.max(0, goal - n);
   document.getElementById("left").textContent = left > 0
     ? "Vēl vajadzīgas " + left.toLocaleString("lv-LV") + " atbildes."
     : "Slieksnis ir sasniegts. Rezultāti tiek sagatavoti.";
-  if (d.atjaunots) document.getElementById("upd").textContent = "Atbilžu skaits atjaunots " + d.atjaunots + ". Rezultāti tiks publicēti, kad būs saņemtas 1500 derīgas atbildes.";
+  if (d.atjaunots) document.getElementById("upd").textContent = "Atjaunots " + d.atjaunots + ".";
   if (typeof d.aptaujas_saite === "string" && d.aptaujas_saite.startsWith("https://")) {
     const s = document.getElementById("survey");
     s.textContent = "";

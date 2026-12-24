@@ -1,6 +1,6 @@
 # R\*sols
 
-Aptauja par viena ēdiena nosaukuma divu formu lietojumu Latvijas pašvaldībās. Projekta mērķis ir parādīt, kā publiski diskutētu jautājumu var pārbaudīt ar zinātnisku metodi: hipotēzes pirms datiem, iepriekš noteikts analīzes slieksnis, atvērti dati un kods.
+Pētījums par viena ēdiena nosaukuma divu formu izplatību Latvijas pašvaldībās. Projekta mērķis ir parādīt, kā publiski diskutētu jautājumu var pārbaudīt ar zinātnisku metodi: hipotēzes pirms datiem, iepriekš noteikts analīzes slieksnis, atvērti dati un kods.
 
 Autors: Edmunds Vanags, biedrība Slow Science.
 
