@@ -148,12 +148,20 @@ A	0	A2		30–44		lv
 A	0	A3		45–59		lv								
 A	0	A4		60–74		lv								
 A	0	A5		75 un vairāk		lv								
-Q	L	Q10	1	Kāda valoda bija galvenā Jūsu ģimenē, kad bijāt bērns?		lv		Y						
+Q	L	Q10	1	Kāda valoda bija galvenā Jūsu ģimenē, kad bijāt bērns?	Ja ģimenē vienlīdz lietoja latviešu un vēl kādu valodu, izvēlieties „latviešu un vēl kāda valoda”.	lv		Y	Y					
 A	0	A1		latviešu		lv								
 A	0	A2		latgaliešu		lv								
-A	0	A3		latviešu un vēl kāda		lv								
-A	0	A4		cita		lv								
-Q	Y	Q11	1	Vai Jūsu darbs vai studijas ir saistītas ar latviešu valodu, piemēram, filoloģija, rediģēšana, valodas mācīšana vai tulkošana?		lv		Y						
+A	0	A3		lībiešu		lv								
+A	0	A4		krievu		lv								
+A	0	A5		baltkrievu		lv								
+A	0	A6		ukraiņu		lv								
+A	0	A7		poļu		lv								
+A	0	A8		lietuviešu		lv								
+A	0	A9		igauņu		lv								
+A	0	A10		latviešu un vēl kāda valoda		lv								
+Q	L	Q11	1	Vai Jūsu darbs vai studijas ir saistītas ar latviešu valodu, piemēram, filoloģija, rediģēšana, valodas mācīšana vai tulkošana?		lv		Y						
+A	0	Y		jā		lv								
+A	0	N		nē		lv								
 Q	L	Q12	1	Jūsu augstākā iegūtā izglītība		lv		Y						
 A	0	A1		pamata vai zemāka		lv								
 A	0	A2		vidējā vai vidējā profesionālā		lv								
