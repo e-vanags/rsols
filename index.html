@@ -135,6 +135,11 @@ footer{padding:28px 0 56px;border-top:1px solid var(--line)}
 <script>
 const W = document.getElementById("waffle");
 for (let i = 0; i < 150; i++) W.appendChild(document.createElement("i"));
+function saite(u) {
+  const k = (new URLSearchParams(location.search).get("k") || "").toLowerCase();
+  if (!/^[a-z0-9_-]{1,20}$/.test(k)) return u;
+  try { const x = new URL(u); x.searchParams.set("kanals", k); return x.toString(); } catch (e) { return u; }
+}
 function show(d) {
   const n = Math.max(0, +d.n || 0), goal = +d.slieksnis || 1500;
   document.getElementById("n").textContent = n.toLocaleString("lv-LV");
@@ -149,7 +154,7 @@ function show(d) {
     const s = document.getElementById("survey");
     s.textContent = "";
     const p = document.createElement("p"); p.style.marginTop = "16px";
-    const a = document.createElement("a"); a.className = "btn"; a.href = d.aptaujas_saite; a.textContent = "Sākt aptauju";
+    const a = document.createElement("a"); a.className = "btn"; a.href = saite(d.aptaujas_saite); a.textContent = "Sākt aptauju";
     p.appendChild(a); s.appendChild(p);
   }
 }
