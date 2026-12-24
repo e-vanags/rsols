@@ -1,2 +1,30 @@
-# rsols
-R*sols: aptauja par viena ēdiena nosaukumu Latvijas novados
+# R\*sols
+
+Aptauja par viena ēdiena nosaukuma divu formu lietojumu Latvijas pašvaldībās. Projekta mērķis ir ar nelielu humoru parādīt, kā strīdu no komentāru sadaļas var izšķirt ar zinātnisku metodi: hipotēzes pirms datiem, iepriekš noteikts analīzes slieksnis, atvērti dati un kods.
+
+Autors: Edmunds Vanags, biedrība Slow Science.
+
+## Kas ir šajā repozitorijā
+
+| Fails vai mape | Saturs |
+| --- | --- |
+| `PREREG.md` | Priekšreģistrācija: astoņas hipotēzes, analīzes plāns, analīzes slieksnis, jaudas pamatojums |
+| `aptauja/rsols_aptauja.txt` | Aptaujas struktūra LimeSurvey importa formātā (13 jautājumi) |
+
+Lapa, analīzes kods un atvērtie dati tiks pievienoti vēlāk.
+
+## Priekšreģistrācija
+
+Priekšreģistrācija ir publicēta Zenodo pirms datu vākšanas sākuma: https://doi.org/10.5281/zenodo.25610600
+
+`PREREG.md` šajā repozitorijā ir tā paša teksta kopija. Ja abi atšķiras, noteicošā ir Zenodo versija.
+
+## Laika grafiks
+
+- Datu vākšana: līdz 2027. gada 31. janvārim.
+- Apstiprinošā analīze: vienu reizi, uz pirmajām 1500 derīgajām atbildēm.
+- Līdz tam lapā redzams tikai atbilžu skaits.
+
+## Licence
+
+Teksti un dati: CC BY 4.0.

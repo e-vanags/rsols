@@ -1,0 +1,156 @@
+class	type/scale	name	relevance	text	help	language	validation	mandatory	other	default	same_default	random_order	hidden	other_replace_text
+S		language		lv										
+S		additional_languages												
+S		anonymized		Y										
+S		datestamp		Y										
+S		ipaddr		N										
+S		refurl		Y										
+S		usecookie		Y										
+S		format		G										
+S		showprogress		Y										
+S		allowprev		Y										
+S		questionindex		0										
+S		showwelcome		Y										
+S		showxquestions		N										
+S		shownoanswer		N										
+SL		surveyls_title		R*sols		lv								
+SL		surveyls_description		Aptauja par viena ēdiena nosaukumu Latvijas novados		lv								
+SL		surveyls_welcometext		<p><strong>Kā jūs saucat šo ēdienu?</strong></p><p>Mēs pētām, kā Latvijas dažādās vietās sauc auksto salātu ēdienu ar kartupeļiem, gurķiem, olām un krējuma vai majonēzes mērci. Aptauja ir anonīma, tajā ir 13 jautājumi, un aizpildīšana aizņems apmēram 3 minūtes. Šeit nav pareizu vai nepareizu atbilžu. Mūs interesē, kā jūs patiešām runājat.</p><p>Aptauja paredzēta 18 gadus veciem un vecākiem. Rezultātus publicēsim kā karti.</p><p>Aptaujas veicējs: [vārds, uzvārds, iestāde, e-pasts]</p>		lv								
+SL		surveyls_endtext		<p>Paldies! Abas formas ir plaši lietotas. Rezultātu karti publicēsim [kur, kad].</p>		lv								
+G		Vārda lietojums	1			lv								
+Q	L	Q1	1	Kā jūs parasti sakāt, kad runājat?		lv		Y	Y			1		
+A	0	A1		rasols		lv								
+A	0	A2		rosols		lv								
+Q	L	Q2	1	Kā jūs parasti rakstāt, piemēram, ziņās, receptēs vai sociālajos tīklos?		lv		Y	Y			1		
+A	0	A1		rasols		lv								
+A	0	A2		rosols		lv								
+Q	L	Q3	1	Kā šo ēdienu sauca jūsu ģimenē, kad bijāt bērns?		lv		Y	Y			1		
+A	0	A1		rasols		lv								
+A	0	A2		rosols		lv								
+A	0	A9		neatceros		lv								
+Q	L	Q4	1	Kuru formu jūs uzskatāt par pareizu?		lv		Y						
+A	0	A1		rasols		lv								
+A	0	A2		rosols		lv								
+A	0	A3		abas ir pareizas		lv								
+A	0	A9		nezinu		lv								
+G		Kur jūs uzaugāt	1			lv								
+Q	!	Q5	1	Kurā pašvaldībā atrodas vieta, kur jūs pavadījāt lielāko bērnības daļu (līdz 15 gadu vecumam)?	Izvēlieties pašvaldību, kurā šī vieta ir tagad. Jēkabpils, Ogre un Valmiera: izvēlieties attiecīgo novadu. Varakļāni un Murmastiene: izvēlieties Madonas novadu.	lv		Y						
+A	0	P01		Rīga		lv								
+A	0	P02		Daugavpils		lv								
+A	0	P03		Jelgava		lv								
+A	0	P04		Jūrmala		lv								
+A	0	P05		Liepāja		lv								
+A	0	P06		Rēzekne		lv								
+A	0	P07		Ventspils		lv								
+A	0	P08		Aizkraukles novads		lv								
+A	0	P09		Alūksnes novads		lv								
+A	0	P10		Augšdaugavas novads		lv								
+A	0	P11		Ādažu novads		lv								
+A	0	P12		Balvu novads		lv								
+A	0	P13		Bauskas novads		lv								
+A	0	P14		Cēsu novads		lv								
+A	0	P15		Dienvidkurzemes novads		lv								
+A	0	P16		Dobeles novads		lv								
+A	0	P17		Gulbenes novads		lv								
+A	0	P18		Jelgavas novads		lv								
+A	0	P19		Jēkabpils novads		lv								
+A	0	P20		Krāslavas novads		lv								
+A	0	P21		Kuldīgas novads		lv								
+A	0	P22		Ķekavas novads		lv								
+A	0	P23		Limbažu novads		lv								
+A	0	P24		Līvānu novads		lv								
+A	0	P25		Ludzas novads		lv								
+A	0	P26		Madonas novads		lv								
+A	0	P27		Mārupes novads		lv								
+A	0	P28		Ogres novads		lv								
+A	0	P29		Olaines novads		lv								
+A	0	P30		Preiļu novads		lv								
+A	0	P31		Rēzeknes novads		lv								
+A	0	P32		Ropažu novads		lv								
+A	0	P33		Salaspils novads		lv								
+A	0	P34		Saldus novads		lv								
+A	0	P35		Saulkrastu novads		lv								
+A	0	P36		Siguldas novads		lv								
+A	0	P37		Smiltenes novads		lv								
+A	0	P38		Talsu novads		lv								
+A	0	P39		Tukuma novads		lv								
+A	0	P40		Valkas novads		lv								
+A	0	P41		Valmieras novads		lv								
+A	0	P42		Ventspils novads		lv								
+A	0	P43		Ārpus Latvijas		lv								
+Q	S	Q6	1	Kura ir tuvākā pilsēta vai pagasts šajā vietā?	Nav obligāti.	lv		N						
+Q	!	Q7	1	Kurā pašvaldībā jūs dzīvojat tagad?	Jēkabpils, Ogre un Valmiera: izvēlieties attiecīgo novadu. Varakļāni un Murmastiene: izvēlieties Madonas novadu.	lv		Y						
+A	0	P01		Rīga		lv								
+A	0	P02		Daugavpils		lv								
+A	0	P03		Jelgava		lv								
+A	0	P04		Jūrmala		lv								
+A	0	P05		Liepāja		lv								
+A	0	P06		Rēzekne		lv								
+A	0	P07		Ventspils		lv								
+A	0	P08		Aizkraukles novads		lv								
+A	0	P09		Alūksnes novads		lv								
+A	0	P10		Augšdaugavas novads		lv								
+A	0	P11		Ādažu novads		lv								
+A	0	P12		Balvu novads		lv								
+A	0	P13		Bauskas novads		lv								
+A	0	P14		Cēsu novads		lv								
+A	0	P15		Dienvidkurzemes novads		lv								
+A	0	P16		Dobeles novads		lv								
+A	0	P17		Gulbenes novads		lv								
+A	0	P18		Jelgavas novads		lv								
+A	0	P19		Jēkabpils novads		lv								
+A	0	P20		Krāslavas novads		lv								
+A	0	P21		Kuldīgas novads		lv								
+A	0	P22		Ķekavas novads		lv								
+A	0	P23		Limbažu novads		lv								
+A	0	P24		Līvānu novads		lv								
+A	0	P25		Ludzas novads		lv								
+A	0	P26		Madonas novads		lv								
+A	0	P27		Mārupes novads		lv								
+A	0	P28		Ogres novads		lv								
+A	0	P29		Olaines novads		lv								
+A	0	P30		Preiļu novads		lv								
+A	0	P31		Rēzeknes novads		lv								
+A	0	P32		Ropažu novads		lv								
+A	0	P33		Salaspils novads		lv								
+A	0	P34		Saldus novads		lv								
+A	0	P35		Saulkrastu novads		lv								
+A	0	P36		Siguldas novads		lv								
+A	0	P37		Smiltenes novads		lv								
+A	0	P38		Talsu novads		lv								
+A	0	P39		Tukuma novads		lv								
+A	0	P40		Valkas novads		lv								
+A	0	P41		Valmieras novads		lv								
+A	0	P42		Ventspils novads		lv								
+A	0	P43		Ārpus Latvijas		lv								
+Q	F	Q8	1	Kurā Latvijas daļā uzauga jūsu vecāki?		lv		Y						
+SQ	0	SQ001		Māte		lv								
+SQ	0	SQ002		Tēvs		lv								
+A	0	A1		Kurzeme		lv								
+A	0	A2		Zemgale		lv								
+A	0	A3		Sēlija		lv								
+A	0	A4		Vidzeme		lv								
+A	0	A5		Latgale		lv								
+A	0	A6		Rīga		lv								
+A	0	A7		ārpus Latvijas		lv								
+A	0	A9		nezinu		lv								
+G		Par jums	1			lv								
+Q	L	Q9	1	Jūsu vecums		lv		Y						
+A	0	A1		18–29		lv								
+A	0	A2		30–44		lv								
+A	0	A3		45–59		lv								
+A	0	A4		60–74		lv								
+A	0	A5		75 un vairāk		lv								
+Q	L	Q10	1	Kāda valoda bija galvenā jūsu ģimenē, kad bijāt bērns?		lv		Y						
+A	0	A1		latviešu		lv								
+A	0	A2		latgaliešu		lv								
+A	0	A3		latviešu un vēl kāda		lv								
+A	0	A4		cita		lv								
+Q	Y	Q11	1	Vai jūsu darbs vai studijas ir saistītas ar latviešu valodu, piemēram, filoloģija, rediģēšana, valodas mācīšana vai tulkošana?		lv		Y						
+Q	L	Q12	1	Jūsu augstākā iegūtā izglītība		lv		Y						
+A	0	A1		pamata vai zemāka		lv								
+A	0	A2		vidējā vai vidējā profesionālā		lv								
+A	0	A3		augstākā (bakalaurs vai līdzvērtīga)		lv								
+A	0	A4		augstākā (maģistrs vai doktors)		lv								
+Q	T	Q13	1	Ja vēlaties, pastāstiet, kāpēc sakāt tieši tā.		lv		N						
+Q	S	kanals	1	Kanāls	Slēpts lauks, ko aizpilda no saites parametra ?kanals=	lv		N					1	
