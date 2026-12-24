@@ -15,26 +15,26 @@ S		showxquestions		N
 S		shownoanswer		N										
 SL		surveyls_title		R*sols		lv								
 SL		surveyls_description		Aptauja par viena ēdiena nosaukumu Latvijas novados		lv								
-SL		surveyls_welcometext		<p><strong>Kā jūs saucat šo ēdienu?</strong></p><p>Šajā pētījumā tiek noskaidrots, kā dažādās Latvijas vietās sauc tradicionālo svētku galda salātu ēdienu, kas šeit apzīmēts kā „R*sols”. Aptauja nav par recepti vai sastāvdaļām, tikai par nosaukuma lietojumu. Aptauja ir anonīma, tajā ir 13 jautājumi, un aizpildīšana aizņems apmēram 3 minūtes. Pareizu vai nepareizu atbilžu nav.</p><p>Aptauja paredzēta 18 gadus veciem un vecākiem. Rezultāti tiks publicēti kā karte.</p><p>Aptaujas veicējs: [vārds, uzvārds, iestāde, e-pasts]</p>		lv								
+SL		surveyls_welcometext		<p><strong>Kā Jūs saucat šo ēdienu?</strong></p><p>Šajā pētījumā tiek noskaidrots, kā dažādās Latvijas vietās sauc tradicionālo svētku galda salātu ēdienu, kas šeit apzīmēts kā „R*sols”. Aptauja nav par recepti vai sastāvdaļām, tikai par nosaukuma lietojumu. Aptauja ir anonīma, tajā ir 13 jautājumi, un aizpildīšana aizņems apmēram 3 minūtes. Pareizu vai nepareizu atbilžu nav.</p><p>Aptauja paredzēta 18 gadus veciem un vecākiem. Rezultāti tiks publicēti kā karte.</p><p>Aptaujas veicējs: Edmunds Vanags, biedrība Slow Science.</p>		lv								
 SL		surveyls_endtext		<p>Paldies! Abas formas ir plaši lietotas. Rezultāti tiks publicēti vietnē e-vanags.github.io/rsols.</p>		lv								
 G		Vārda lietojums	1			lv								
-Q	L	Q1	1	Kā jūs parasti sakāt, kad runājat?		lv		Y	Y			1		
+Q	L	Q1	1	Kā Jūs parasti sakāt, kad runājat?		lv		Y	Y			1		
 A	0	A1		rasols		lv								
 A	0	A2		rosols		lv								
-Q	L	Q2	1	Kā jūs parasti rakstāt, piemēram, ziņās, receptēs vai sociālajos tīklos?		lv		Y	Y			1		
+Q	L	Q2	1	Kā Jūs parasti rakstāt, piemēram, ziņās, receptēs vai sociālajos tīklos?		lv		Y	Y			1		
 A	0	A1		rasols		lv								
 A	0	A2		rosols		lv								
-Q	L	Q3	1	Kā šo ēdienu sauca jūsu ģimenē, kad bijāt bērns?		lv		Y	Y			1		
+Q	L	Q3	1	Kā šo ēdienu sauca Jūsu ģimenē, kad bijāt bērns?		lv		Y	Y			1		
 A	0	A1		rasols		lv								
 A	0	A2		rosols		lv								
 A	0	A9		neatceros		lv								
-Q	L	Q4	1	Kuru formu jūs uzskatāt par pareizu?		lv		Y						
+Q	L	Q4	1	Kuru formu Jūs uzskatāt par pareizu?		lv		Y						
 A	0	A1		rasols		lv								
 A	0	A2		rosols		lv								
 A	0	A3		abas ir pareizas		lv								
 A	0	A9		nezinu		lv								
-G		Kur jūs uzaugāt	1			lv								
-Q	!	Q5	1	Kurā pašvaldībā atrodas vieta, kur jūs pavadījāt lielāko bērnības daļu (līdz 15 gadu vecumam)?	Izvēlieties pašvaldību, kurā šī vieta ir tagad. Jēkabpils, Ogre un Valmiera: izvēlieties attiecīgo novadu. Varakļāni un Murmastiene: izvēlieties Madonas novadu.	lv		Y						
+G		Kur Jūs uzaugāt	1			lv								
+Q	!	Q5	1	Kurā pašvaldībā atrodas vieta, kur Jūs pavadījāt lielāko bērnības daļu (līdz 15 gadu vecumam)?	Izvēlieties pašvaldību, kurā šī vieta ir tagad. Jēkabpils, Ogre un Valmiera: izvēlieties attiecīgo novadu. Varakļāni un Murmastiene: izvēlieties Madonas novadu.	lv		Y						
 A	0	P01		Rīga		lv								
 A	0	P02		Daugavpils		lv								
 A	0	P03		Jelgava		lv								
@@ -78,8 +78,8 @@ A	0	P40		Valkas novads		lv
 A	0	P41		Valmieras novads		lv								
 A	0	P42		Ventspils novads		lv								
 A	0	P43		Ārpus Latvijas		lv								
-Q	S	Q6	1	Kura ir tuvākā pilsēta vai pagasts šajā vietā?	Nav obligāti.	lv		N						
-Q	!	Q7	1	Kurā pašvaldībā jūs dzīvojat tagad?	Jēkabpils, Ogre un Valmiera: izvēlieties attiecīgo novadu. Varakļāni un Murmastiene: izvēlieties Madonas novadu.	lv		Y						
+Q	S	Q6	1	Kurā pilsētā vai pagastā Jūs pavadījāt lielāko bērnības daļu?	Ierakstiet pilsētas vai pagasta nosaukumu, piemēram, „Rūjiena” vai „Naukšēnu pagasts”. Šis jautājums nav obligāts.	lv		N						
+Q	!	Q7	1	Kurā pašvaldībā Jūs dzīvojat tagad?	Jēkabpils, Ogre un Valmiera: izvēlieties attiecīgo novadu. Varakļāni un Murmastiene: izvēlieties Madonas novadu.	lv		Y						
 A	0	P01		Rīga		lv								
 A	0	P02		Daugavpils		lv								
 A	0	P03		Jelgava		lv								
@@ -123,7 +123,7 @@ A	0	P40		Valkas novads		lv
 A	0	P41		Valmieras novads		lv								
 A	0	P42		Ventspils novads		lv								
 A	0	P43		Ārpus Latvijas		lv								
-Q	F	Q8	1	Kurā Latvijas daļā uzauga jūsu vecāki?		lv		Y						
+Q	F	Q8	1	Kurā Latvijas daļā uzauga Jūsu vecāki?		lv		Y						
 SQ	0	SQ001		Māte		lv								
 SQ	0	SQ002		Tēvs		lv								
 A	0	A1		Kurzeme		lv								
@@ -134,19 +134,19 @@ A	0	A5		Latgale		lv
 A	0	A6		Rīga		lv								
 A	0	A7		ārpus Latvijas		lv								
 A	0	A9		nezinu		lv								
-G		Par jums	1			lv								
+G		Par Jums	1			lv								
 Q	L	Q9	1	Jūsu vecums		lv		Y						
 A	0	A1		18–29		lv								
 A	0	A2		30–44		lv								
 A	0	A3		45–59		lv								
 A	0	A4		60–74		lv								
 A	0	A5		75 un vairāk		lv								
-Q	L	Q10	1	Kāda valoda bija galvenā jūsu ģimenē, kad bijāt bērns?		lv		Y						
+Q	L	Q10	1	Kāda valoda bija galvenā Jūsu ģimenē, kad bijāt bērns?		lv		Y						
 A	0	A1		latviešu		lv								
 A	0	A2		latgaliešu		lv								
 A	0	A3		latviešu un vēl kāda		lv								
 A	0	A4		cita		lv								
-Q	Y	Q11	1	Vai jūsu darbs vai studijas ir saistītas ar latviešu valodu, piemēram, filoloģija, rediģēšana, valodas mācīšana vai tulkošana?		lv		Y						
+Q	Y	Q11	1	Vai Jūsu darbs vai studijas ir saistītas ar latviešu valodu, piemēram, filoloģija, rediģēšana, valodas mācīšana vai tulkošana?		lv		Y						
 Q	L	Q12	1	Jūsu augstākā iegūtā izglītība		lv		Y						
 A	0	A1		pamata vai zemāka		lv								
 A	0	A2		vidējā vai vidējā profesionālā		lv								
