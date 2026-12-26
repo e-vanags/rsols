@@ -39,10 +39,10 @@ except (TypeError, ValueError):
 
 with open(FAILS, encoding="utf-8") as f:
     kops = json.load(f)
-if kops.get("n") != n or not kops.get("atjaunots"):
-    kops["n"] = n
-    kops["atjaunots"] = datetime.now(ZoneInfo("Europe/Riga")).strftime("%d.%m.%Y %H:%M")
-    with open(FAILS, "w", encoding="utf-8") as f:
-        json.dump(kops, f, ensure_ascii=False)
-        f.write("\n")
+# Laiks tiek ierakstīts katrā palaišanā, lai lapā būtu redzams pēdējās pārbaudes laiks.
+kops["n"] = n
+kops["atjaunots"] = datetime.now(ZoneInfo("Europe/Riga")).strftime("%d.%m.%Y %H:%M")
+with open(FAILS, "w", encoding="utf-8") as f:
+    json.dump(kops, f, ensure_ascii=False)
+    f.write("\n")
 print("Pabeigtas atbildes:", n)
